@@ -6,25 +6,31 @@ import { GrilleLogos } from "@/components/grille-logos";
 import { LienTracker } from "@/components/lien-tracker";
 import { AnimatedSection } from "@/components/animated-section";
 import { Accordion } from "@/components/accordion";
+import { CarteTemoignage } from "@/components/carte-temoignage";
+import Image from "next/image";
 
 const CALENDRIER = "https://calendar.app.google/xaB44wDhgrkCX8Rj8";
 
 type DirectionClientProps = {
   logoClients: { nom: string; image?: string }[];
   faq: { question: string; reponse: string }[];
+  temoignages: { nom: string; entreprise: string; texte: string; avatar?: string }[];
 };
 
-export function DirectionClient({ logoClients, faq }: DirectionClientProps) {
+export function DirectionClient({ logoClients, faq, temoignages }: DirectionClientProps) {
   return (
     <>
       {/* Hero */}
       <Section bg="dark" className="!py-0 -mt-[88px] pt-[88px]">
-          <div className="max-w-[840px] mx-auto text-center pt-28 pb-20 md:py-28">
+        {/* Portrait à droite à partir de 1280 px (même gabarit que l'accueil) :
+            donne à Google une vraie photo pour la carte de l'aperçu IA. */}
+        <div className="pt-28 pb-20 md:py-28 xl:grid xl:grid-cols-[minmax(0,1fr)_340px] xl:gap-12 xl:items-center">
+          <div className="max-w-[840px] mx-auto text-center xl:mx-0 xl:text-left">
             <p className="text-sm font-bold tracking-[0.12em] uppercase text-violet-light mb-4">
               Direction Marketing externalisée
             </p>
             <h1 className="mb-6 text-white">
-              Directeur Marketing externalisé à temps partiel
+              Directeur marketing externalisé (CMO) à temps partiel
             </h1>
             <p className="text-lg leading-8 text-white/60 mb-8 tracking-[-0.02em]">
               La{" "}
@@ -41,12 +47,39 @@ export function DirectionClient({ logoClients, faq }: DirectionClientProps) {
               <strong className="text-white/90">
                 CMO externalisé (Chief Marketing Officer)
               </strong>
-              {" "}senior, la flexibilité en plus.
+              {" "}senior, ce que les Anglo-Saxons appellent un{" "}
+              <em>fractional CMO</em>, la flexibilité en plus.
             </p>
             <Bouton href={CALENDRIER} externe variante="glow">
               Réserver un échange de 30 minutes →
             </Bouton>
+            <div className="mt-8 flex items-center justify-center gap-3 xl:hidden">
+              {/* alt vide : le nom est écrit juste à côté */}
+              <Image
+                src="/images/thomas-portrait.webp"
+                alt=""
+                width={104}
+                height={104}
+                loading="eager"
+                className="w-[52px] h-[52px] rounded-full object-cover object-top ring-2 ring-white/25 shrink-0"
+              />
+              <p className="text-sm leading-snug text-white/70 text-left">
+                <span className="block font-medium text-white">Thomas Carrère</span>
+                Plus de 150 entreprises accompagnées
+              </p>
+            </div>
           </div>
+          <div className="hidden xl:block relative aspect-[4/5] rounded-xl overflow-hidden ring-1 ring-white/15">
+            <Image
+              src="/images/thomas-portrait.webp"
+              alt="Thomas Carrère, directeur marketing externalisé"
+              fill
+              sizes="340px"
+              loading="eager"
+              className="object-cover object-top"
+            />
+          </div>
+        </div>
       </Section>
 
       {/* C'est pour qui */}
@@ -219,6 +252,80 @@ export function DirectionClient({ logoClients, faq }: DirectionClientProps) {
             </AnimatedSection>
           ))}
         </div>
+      </Section>
+
+      {/* Témoignages */}
+      <Section bg="alt">
+        <AnimatedSection>
+          <div className="text-center mb-12">
+            <p className="text-sm font-bold tracking-[0.08em] uppercase text-text-muted mb-4">
+              Témoignages
+            </p>
+            <h2>Ce qu&apos;en disent les dirigeants</h2>
+          </div>
+        </AnimatedSection>
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {temoignages.map((t, i) => (
+            <AnimatedSection key={t.nom} delay={i * 100}>
+              <CarteTemoignage
+                nom={t.nom}
+                entreprise={t.entreprise}
+                texte={t.texte}
+                avatar={t.avatar}
+              />
+            </AnimatedSection>
+          ))}
+        </div>
+      </Section>
+
+      {/* CMO externalisé pour un SaaS */}
+      <Section>
+        <AnimatedSection>
+          <div className="max-w-[840px] mx-auto text-center mb-12">
+            <h2 className="mb-4">
+              CMO externalisé pour un éditeur de logiciel ou un SaaS
+            </h2>
+            <p className="text-lg leading-8 text-text tracking-[-0.02em]">
+              Dans un SaaS B2B, le marketing ne s&apos;arrête pas à
+              l&apos;inscription. Le rôle du CMO externalisé reste le même :
+              fixer le plan, piloter ceux qui exécutent, suivre les chiffres.
+              Trois chantiers s&apos;y ajoutent.
+            </p>
+          </div>
+        </AnimatedSection>
+        <div className="grid md:grid-cols-3 gap-8">
+          {[
+            {
+              titre: "Acquisition",
+              texte:
+                "Choisir les canaux qui amènent les bons comptes (contenu, partenaires, parrainage, publicité) et suivre ce que coûte chaque nouveau client.",
+            },
+            {
+              titre: "Activation",
+              texte:
+                "Travailler l'essai et la prise en main avec l'équipe produit, pour que les inscrits deviennent des utilisateurs, puis des clients.",
+            },
+            {
+              titre: "Canal partenaires",
+              texte:
+                "Construire l'offre et le discours de vente pour les agences, intégrateurs ou revendeurs qui apportent des clients.",
+            },
+          ].map((item, i) => (
+            <AnimatedSection key={item.titre} delay={i * 80}>
+              <div className="h-full bg-bg-alt rounded-xl p-8">
+                <h3 className="mb-3">{item.titre}</h3>
+                <p className="text-text">{item.texte}</p>
+              </div>
+            </AnimatedSection>
+          ))}
+        </div>
+        <AnimatedSection>
+          <p className="max-w-[840px] mx-auto text-center text-text mt-8">
+            Je connais ce terrain de l&apos;intérieur : je suis associé d&apos;un
+            éditeur de logiciel de gestion de formation, et j&apos;accompagne un
+            éditeur SaaS dans la construction de son canal d&apos;acquisition.
+          </p>
+        </AnimatedSection>
       </Section>
 
       {/* Ma méthode */}

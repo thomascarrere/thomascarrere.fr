@@ -1,0 +1,85 @@
+// Témoignages clients publiés sur le site (accueil et page DME).
+// Pas de balisage Review/AggregateRating : voir CLAUDE.md, section SEO / GEO.
+export const TEMOIGNAGES = [
+  {
+    nom: "Sonia Martinez",
+    entreprise: "AJ Promotion",
+    avatar: "/images/avatar-sonia.webp",
+    texte:
+      "Je ne connaissais pas vraiment les techniques de marketing digital mais je me suis laissé guidée par ses connaissances et son professionnalisme. Et nous avons été très agréablement surpris par le résultat. Nous avons eu des retours très positifs, des nouveaux prospects, une image plus \"humaine\". Thomas est professionnel, sait s'adapter à ses clients et donne des conseils pertinents. Je recommande vivement !",
+  },
+  {
+    nom: "Annabelle Smith",
+    entreprise: "Groupe La Perrière",
+    avatar: "/images/avatar-annabelle.webp",
+    texte:
+      "Thomas m'a été d'un soutien précieux. Il m'a aidé à prendre du recul sur mon poste et mes stratégies, à structurer mes priorités et à explorer des pistes innovantes pour atteindre mes objectifs. Une des forces de Thomas selon moi, c'est sa capacité à comprendre rapidement les enjeux d'une entreprise et à proposer des solutions concrètes et adaptées, tout en transmettant ses connaissances avec clarté.",
+  },
+  {
+    nom: "Claire Pasquier",
+    entreprise: "ETAP-Santé",
+    avatar: "/images/avatar-claire.webp",
+    texte:
+      "J'ai choisi d'être accompagnée par Thomas pour bénéficier de son regard d'expert sur notre communication. Conseils stratégiques, cadrage, outils et astuces du quotidien, Thomas propose toujours une réponse adaptée à nos besoins ! Son recul est un véritable atout pour notre association.",
+  },
+  {
+    nom: "Antoine Devasle",
+    entreprise: "Créalise",
+    avatar: "/images/avatar-antoine.webp",
+    texte:
+      "Thomas a toujours relevé nos défis en intervenant devant des publics divers et variés avec beaucoup de pédagogie. Il a su transmettre sa passion et son expertise du marketing digital avec beaucoup de professionnalisme. Ces différentes expériences en font un vrai couteau suisse pour accompagner au mieux les entreprises dans leur croissance.",
+  },
+  {
+    nom: "Nathan Hoarau",
+    entreprise: "Universweb",
+    avatar: "/images/avatar-nathan.webp",
+    texte:
+      "Thomas est à l'écoute et propose un accompagnement concret avec des pistes de réflexions et des outils très efficaces pour améliorer la gestion de son agence.",
+  },
+  {
+    nom: "Kevin Ouazzani",
+    entreprise: "Augure Data",
+    avatar: "/images/avatar-kevin.webp",
+    texte:
+      "J'ai pu bénéficier de l'expérience et du travail de Thomas, qui m'a accompagné sur les aspects marketing de mon entreprise. Je le recommande pour son niveau de maîtrise du sujet, la personnalisation de l'accompagnement et globalement son professionnalisme.",
+  },
+  {
+    nom: "Émilie Séva",
+    entreprise: "DAC La Réunion",
+    avatar: "/images/avatar-emilie.webp",
+    texte:
+      "Thomas a apporté une expertise inestimable à notre équipe de communication. Son approche proactive et sa collaboration transparente ont grandement contribué à renforcer notre visibilité en ligne et à atteindre nos objectifs de communication externe. Si vous cherchez un expert en marketing digital passionné et dédié à l'excellence, je vous recommande vivement de travailler avec Thomas Carrère.",
+  },
+  {
+    nom: "Nathalie Bucci",
+    entreprise: "Natucci Estetica",
+    avatar: "/images/avatar-nathalie.webp",
+    texte:
+      "Je tiens à vous recommander Thomas avec qui j'ai eu le privilège de collaborer pendant deux mois de coaching intensif axé sur l'amélioration de ma stratégie sur les réseaux sociaux. Thomas s'est avéré être un formateur exceptionnel, alliant une profonde expertise à une personnalité extrêmement sympathique.",
+  },
+  {
+    nom: "Éloïse Checkouri",
+    entreprise: "Woundi",
+    avatar: "/images/avatar-eloise.webp",
+    texte:
+      "J'ai pu bénéficier de plusieurs formations animées par Thomas dans le cadre de mon incubation à La Technopole de La Réunion. Ses formations (Personal Branding, Plateforme de marque) ont été très enrichissantes et m'ont permis de mettre en place des actions correctives rapidement. Très pédagogue, Thomas sait trouver de bons exemples pour illustrer ses propos.",
+  },
+];
+
+// Page Direction marketing externalisée : deux avis de la fiche Google
+// (texte copié tel quel le 10/12/2026, extrait signalé par […]) et un avis du site.
+export const TEMOIGNAGES_DME = [
+  {
+    nom: "Willy Sita",
+    entreprise: "Marbrerie Sita",
+    texte:
+      "Thomas travaille sur notre site internet, nos campagnes publicitaires et a créé un CRM pour mon entreprise qui est un vrai plus. Il nous aide à nous améliorer chaque jour. C'est un réel plaisir de collaborer avec lui quotidiennement.",
+  },
+  {
+    nom: "Dominique Deshayes",
+    entreprise: "SEDRE",
+    texte:
+      "La recherche d'un prestataire en mesure d'accompagner la SEDRE à définir et à structurer sa communication, nous a rapidement orienté vers Thomas CARRERE et sa proposition de \"Directeur Marketing Externalisé\", qui s'est avérée de suite comme la formule adaptée à notre besoin et à nos attentes. […] La mission s'est révélée totalement appropriée, grâce à la qualité et au professionnalisme de Thomas.",
+  },
+  ...TEMOIGNAGES.filter((t) => t.entreprise === "Groupe La Perrière"),
+];
