@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { IMAGE_OG_DME } from "@/lib/seo";
+import { TEMOIGNAGES_DME } from "@/lib/temoignages";
 import { DirectionClient } from "./direction-client";
 
 export const metadata: Metadata = {
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
     absolute: "Directeur marketing externalisé (CMO) dès 1 600 € HT/mois",
   },
   description:
-    "Direction marketing externalisée pour PME : un CMO freelance senior pilote votre marketing digital à temps partiel, sans recruter. Premier échange offert.",
+    "CMO externalisé : un directeur marketing senior fixe le plan, pilote vos prestataires et suit vos chiffres. Dès 1 600 € HT/mois, sans engagement long terme.",
   alternates: { canonical: "/direction-marketing-externalise" },
   openGraph: {
     title: "Directeur marketing externalisé (CMO) dès 1 600 € HT/mois",
@@ -45,6 +46,7 @@ const jsonLdService = {
   serviceType: "Direction marketing externalisée (CMO à temps partagé)",
   description:
     "La direction marketing externalisée consiste à confier le pilotage de sa stratégie marketing à un expert externe, à temps partiel. Trois niveaux d'intensité : Gouvernance, Croissance et CMO complet.",
+  image: "https://thomascarrere.fr/images/thomas-portrait.webp",
   provider: {
     "@type": "Person",
     name: "Thomas Carrère",
@@ -106,9 +108,15 @@ const FAQ = [
   },
   {
     question:
-      "CMO externalisé, CMO freelance, directeur marketing digital externalisé : quelle différence ?",
+      "CMO externalisé, fractional CMO, CMO freelance, directeur marketing digital externalisé : quelle différence ?",
     reponse:
-      "Aucune sur le fond. CMO (Chief Marketing Officer) est le terme anglais pour directeur marketing ; « freelance » ou « à temps partagé » précise qu'il est indépendant. Le directeur marketing digital externalisé désigne le même rôle centré sur le web, les réseaux sociaux et la publicité en ligne. Je pilote le marketing digital comme le marketing commercial : les deux doivent servir le même chiffre d'affaires.",
+      "Aucune sur le fond. CMO (Chief Marketing Officer) est le terme anglais pour directeur marketing ; « fractional CMO » est le nom anglo-saxon du directeur marketing à temps partagé, et « freelance » précise qu'il est indépendant. Le directeur marketing digital externalisé désigne le même rôle centré sur le web, les réseaux sociaux et la publicité en ligne. Je pilote le marketing digital comme le marketing commercial : les deux doivent servir le même chiffre d'affaires.",
+  },
+  {
+    question:
+      "Un CMO externalisé convient-il à un éditeur de logiciel ou à un SaaS ?",
+    reponse:
+      "Oui. Le rôle est le même : fixer le plan, piloter ceux qui exécutent et suivre les chiffres. Dans un SaaS B2B, trois chantiers s'ajoutent : faire venir les bons comptes, les amener à utiliser vraiment l'outil pendant l'essai, et construire le canal des partenaires (agences, intégrateurs, revendeurs) qui apportent des clients.",
   },
   {
     question: "Quelle différence avec une agence marketing ?",
@@ -179,7 +187,11 @@ export default function DirectionMarketing() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
       />
-      <DirectionClient logoClients={LOGOS_CLIENTS} faq={FAQ} />
+      <DirectionClient
+        logoClients={LOGOS_CLIENTS}
+        faq={FAQ}
+        temoignages={TEMOIGNAGES_DME}
+      />
     </>
   );
 }
