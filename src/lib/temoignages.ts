@@ -66,7 +66,20 @@ export const TEMOIGNAGES = [
   },
 ];
 
-// Sélection affichée sur la page Direction marketing externalisée.
-export const TEMOIGNAGES_DME = TEMOIGNAGES.filter((t) =>
-  ["AJ Promotion", "Groupe La Perrière", "Augure Data"].includes(t.entreprise),
-);
+// Page Direction marketing externalisée : deux avis de la fiche Google
+// (texte copié tel quel le 10/12/2026, extrait signalé par […]) et un avis du site.
+export const TEMOIGNAGES_DME = [
+  {
+    nom: "Willy Sita",
+    entreprise: "Marbrerie Sita",
+    texte:
+      "Thomas travaille sur notre site internet, nos campagnes publicitaires et a créé un CRM pour mon entreprise qui est un vrai plus. Il nous aide à nous améliorer chaque jour. C'est un réel plaisir de collaborer avec lui quotidiennement.",
+  },
+  {
+    nom: "Dominique Deshayes",
+    entreprise: "SEDRE",
+    texte:
+      "La recherche d'un prestataire en mesure d'accompagner la SEDRE à définir et à structurer sa communication, nous a rapidement orienté vers Thomas CARRERE et sa proposition de \"Directeur Marketing Externalisé\", qui s'est avérée de suite comme la formule adaptée à notre besoin et à nos attentes. […] La mission s'est révélée totalement appropriée, grâce à la qualité et au professionnalisme de Thomas.",
+  },
+  ...TEMOIGNAGES.filter((t) => t.entreprise === "Groupe La Perrière"),
+];

@@ -323,7 +323,7 @@ export function DirectionClient({ logoClients, faq, temoignages }: DirectionClie
           <p className="max-w-[840px] mx-auto text-center text-text mt-8">
             Je connais ce terrain de l&apos;intérieur : je suis associé d&apos;un
             éditeur de logiciel de gestion de formation, et j&apos;accompagne un
-            éditeur SaaS dans la construction de son canal agences.
+            éditeur SaaS dans la construction de son canal d&apos;acquisition.
           </p>
         </AnimatedSection>
       </Section>
