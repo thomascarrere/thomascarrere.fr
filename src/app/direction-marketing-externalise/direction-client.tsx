@@ -30,7 +30,7 @@ export function DirectionClient({ logoClients, faq, temoignages }: DirectionClie
               Direction Marketing externalisée
             </p>
             <h1 className="mb-6 text-white">
-              Directeur marketing externalisé (CMO) à temps partiel
+              Directeur marketing externalisé (CMO) à temps partiel pour PME
             </h1>
             <p className="text-lg leading-8 text-white/60 mb-8 tracking-[-0.02em]">
               La{" "}
@@ -210,7 +210,7 @@ export function DirectionClient({ logoClients, faq, temoignages }: DirectionClie
               role: "Je gère votre marketing comme une entreprise à part entière.",
               livrables:
                 "Tout le Niveau 2 + Présence renforcée, recrutement et formation de vos futurs collaborateurs internes, gestion globale du budget marketing et retour sur investissement consolidé.",
-              tarif: "Sur devis (selon complexité)",
+              tarif: "Sur devis, au-delà de 4 500 € HT / mois",
             },
           ].map((item, i) => (
             <AnimatedSection key={item.niveau} delay={i * 80}>

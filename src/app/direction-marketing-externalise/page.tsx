@@ -5,13 +5,13 @@ import { DirectionClient } from "./direction-client";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Directeur marketing externalisé (CMO) dès 1 600 € HT/mois",
+    absolute: "Directeur marketing externalisé PME (CMO) dès 1 600 €/mois",
   },
   description:
-    "CMO externalisé : un directeur marketing senior fixe le plan, pilote vos prestataires et suit vos chiffres. Dès 1 600 € HT/mois, sans engagement long terme.",
+    "CMO externalisé pour PME : un directeur marketing senior fixe le plan et pilote vos prestataires. Dès 1 600 € HT/mois, sans engagement long terme.",
   alternates: { canonical: "/direction-marketing-externalise" },
   openGraph: {
-    title: "Directeur marketing externalisé (CMO) dès 1 600 € HT/mois",
+    title: "Directeur marketing externalisé PME (CMO) dès 1 600 €/mois",
     description:
       "La puissance d'un CMO senior, la flexibilité en plus. 3 niveaux d'intensité, sans engagement long terme.",
     url: "/direction-marketing-externalise",
@@ -88,7 +88,7 @@ const jsonLdService = {
         "@type": "Offer",
         name: "CMO complet",
         description:
-          "Gestion intégrale du pôle marketing comme une entreprise à part entière.",
+          "Gestion intégrale du pôle marketing comme une entreprise à part entière. Sur devis, au-delà de 4 500 € HT par mois.",
       },
     ],
   },
@@ -104,7 +104,7 @@ const FAQ = [
   {
     question: "Combien coûte un directeur marketing externalisé ?",
     reponse:
-      "Avec moi, à partir de 1 600 € HT par mois pour le pilotage « Gouvernance », à partir de 2 800 € HT par mois pour le pilotage « Croissance », qui ajoute la production d'un actif clé chaque mois, et sur devis pour un CMO complet. À comparer aux 60 000 à 90 000 € par an d'un directeur marketing salarié, charges comprises.",
+      "Avec moi, à partir de 1 600 € HT par mois pour le pilotage « Gouvernance », à partir de 2 800 € HT par mois pour le pilotage « Croissance », qui ajoute la production d'un actif clé chaque mois, et sur devis, au-delà de 4 500 € HT par mois, pour un CMO complet. À comparer aux 60 000 à 90 000 € par an d'un directeur marketing salarié, charges comprises.",
   },
   {
     question:

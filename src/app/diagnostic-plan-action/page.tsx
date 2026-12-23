@@ -27,6 +27,7 @@ const jsonLdService = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Diagnostic et plan d'action",
+  alternateName: ["Sprint Fondations", "Pack Fondations"],
   serviceType: "Audit et structuration marketing",
   description:
     "Une immersion de 15 jours pour clarifier votre offre, organiser vos outils de vente et tracer votre feuille de route marketing. Inclut la fiche offre, le kit prospection, l'espace de pilotage sur mesure et la feuille de route à 90 jours.",
