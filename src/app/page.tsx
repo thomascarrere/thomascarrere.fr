@@ -41,7 +41,7 @@ const FAQ = [
   {
     question: "Combien coûte un directeur marketing externalisé ?",
     reponse:
-      "Ma Direction Marketing Externalisée coûte de 1 600 à 4 500 € HT par mois, selon le temps consacré : 2 à 5 jours par mois. On commence par le Diagnostic et plan d'action : 2 900 € HT, 15 jours.",
+      "Ma Direction Marketing Externalisée coûte de 1 600 à 4 500 € HT par mois, selon le temps consacré : 2 à 5 jours par mois. Au-delà, c'est sur devis. On commence par le Diagnostic et plan d'action : 2 900 € HT, 15 jours.",
   },
   {
     question:
